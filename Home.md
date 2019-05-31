@@ -113,5 +113,6 @@
           명실상부한 프로젝트 완료보고서입니다.
    4.7. 기타
 
-프로젝트 산출물 양식 다운로드 : project_deliverables.zip
+프로젝트 산출물 양식 다운로드 : [project_deliverables.zip](http://pds23.egloos.com/pds/201204/23/61/project_deliverables.zip)
+
 출처: http://egloos.zum.com/kaludin/v/2860718
